@@ -1,1 +1,4 @@
-Welcome to the cpu-level-11 wiki!
+1. Goals
+2. Strategies
+3. Tactics
+4. Chains
